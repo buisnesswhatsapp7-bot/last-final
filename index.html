@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://cdn.gpteng.co" crossorigin />
+    <link rel="dns-prefetch" href="https://securepubads.g.doubleclick.net" />
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+    <link rel="dns-prefetch" href="https://connect.facebook.net" />
+
+    <title>Sparkle — Meet & Chat with New People Nearby</title>
+
+    <style>
+      *{box-sizing:border-box}
+      html,body,#root{margin:0;padding:0;background:hsl(340,30%,97%);color:hsl(240,10%,20%);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+      #root>div{max-width:28rem;margin:0 auto;min-height:100vh}
+      @font-face{font-family:"CameraPla";font-display:swap;src:local("Arial")}
+
+      /* Static shell styles — visible before React loads */
+      #lcp-shell{max-width:28rem;margin:0 auto;background:hsl(340,30%,97%);min-height:100vh}
+      #lcp-header{display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem}
+      #lcp-logo{display:flex;align-items:center;gap:.5rem;font-size:1.25rem;font-weight:700;color:hsl(240,10%,20%)}
+      #lcp-logo svg{color:hsl(330,80%,60%)}
+      #lcp-card{margin:.5rem 1rem 0;border-radius:1rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.15)}
+      #lcp-img{width:100%;aspect-ratio:4/3;-o-object-fit:cover;object-fit:cover;display:block}
+      #lcp-bar{height:4px;background:linear-gradient(90deg,hsl(330,80%,60%),hsl(20,90%,60%));width:60%;border-radius:2px;margin:.75rem auto}
+    </style>
+
+    <meta name="description" content="Discover matches, chat instantly, and meet new people nearby with Sparkle's playful, modern dating experience." />
+    <meta name="author" content="Sparkle" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sparkle — Meet & Chat with New People Nearby">
+    <meta property="og:description" content="Discover matches, chat instantly, and meet new people nearby with Sparkle.">
+    <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/336cd280-4737-4f00-a83c-d2e430f0af31/id-preview-1a05e177--aa71a6ec-6ab5-4016-8d49-0ead986c660d.lovable.app-1776085281331.png">
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:title" content="Sparkle — Meet & Chat with New People Nearby">
+    <meta name="twitter:description" content="Discover matches, chat instantly, and meet new people nearby with Sparkle.">
+    <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/336cd280-4737-4f00-a83c-d2e430f0af31/id-preview-1a05e177--aa71a6ec-6ab5-4016-8d49-0ead986c660d.lovable.app-1776085281331.png">
+    <script type="module" crossorigin src="/assets/index-BuL5vTlb.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-sNOpMyXW.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-B9PESfMK.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-router-MxLPyfY2.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DZiGjdbJ.css">
+  </head>
+
+  <body>
+    <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1288773462830996&ev=PageView&noscript=1"
+    /></noscript>
+
+    <!--
+      CRITICAL: Static LCP shell — renders instantly before ANY JS loads.
+      React mounts into #root and this shell is hidden automatically.
+      This makes Sofia's image the LCP element discovered at t=0.
+    -->
+    <div id="lcp-shell" aria-hidden="true">
+      <div id="lcp-header">
+        <div id="lcp-logo">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          Sparkle
+        </div>
+      </div>
+      <div id="lcp-card">
+        <img
+          id="lcp-img"
+          src="/assets/profile-sofia--JHGlMHV.webp"
+          alt="Sofia, 26"
+          width="400"
+          height="300"
+          fetchpriority="high"
+          decoding="sync"
+        />
+      </div>
+      <div id="lcp-bar"></div>
+    </div>
+
+    <div id="root"></div>
+
+
+    <!-- Hide shell once React has mounted -->
+    <script>
+      (function() {
+        var shell = document.getElementById('lcp-shell');
+        var root = document.getElementById('root');
+        var observer = new MutationObserver(function() {
+          if (root && root.childElementCount > 0) {
+            shell.style.display = 'none';
+            observer.disconnect();
+          }
+        });
+        if (root) observer.observe(root, { childList: true });
+      })();
+    </script>
+
+    <!-- GA — fires 3s after load, never blocks paint -->
+    <script>
+      window.addEventListener('load', function() {
+        setTimeout(function() {
+          var s = document.createElement('script');
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-G176TZC8TC';
+          s.async = true;
+          document.head.appendChild(s);
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          window.gtag = gtag;
+          gtag('js', new Date());
+          gtag('config', 'G-G176TZC8TC');
+        }, 3000);
+      });
+    </script>
+
+    <!-- Meta Pixel — fires 3s after load -->
+    <script>
+      window.addEventListener('load', function() {
+        setTimeout(function() {
+          !function(f,b,e,v,n,t,s)
+          {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+          n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+          if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+          n.queue=[];t=b.createElement(e);t.async=!0;
+          t.src=v;s=b.getElementsByTagName(e)[0];
+          s.parentNode.insertBefore(t,s)}(window, document,'script',
+          'https://connect.facebook.net/en_US/fbevents.js');
+          fbq('init', '1288773462830996');
+          fbq('track', 'PageView');
+        }, 3000);
+      });
+    </script>
+  </body>
+</html>
